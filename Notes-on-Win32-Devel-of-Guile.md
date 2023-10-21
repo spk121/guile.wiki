@@ -1,5 +1,9 @@
 # Stuff I learned while developing on Windows
 
+## Crash events in Event Viewer
+Some information about crashes is in Event Viewer under
+`Event Viewer (local)\Windows Logs\Application`
+
 ## Crash Dumps
 
 To get crash dumps to appear in a useful place, need to edit registry:
